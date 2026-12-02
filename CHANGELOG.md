@@ -1,4 +1,20 @@
 <!-- header goes here -->
+## [5.1.7](https://github.com/kristof-mattei/autoheal-rs/compare/v5.1.6..v5.1.7) - 2026-12-02
+
+### 🐛 Bug Fixes
+
+- *(ci)* Run the Codecov.io uploads in separate parallel blocks by [Kristof Mattei](https://github.com/kristof-mattei) ([`60adfde`](https://github.com/kristof-mattei/autoheal-rs/commit/60adfdecdd9495107682f6483b12eb4ccbe3538a))
+- *(deps)* Update rust crate url to v2.5.9 by [renovate\[bot\]](https://github.com/renovate[bot]) ([`5c3b138`](https://github.com/kristof-mattei/autoheal-rs/commit/5c3b1383d25f2bcab47e7b44ceddbc444d5e7be2))
+- *(deps)* Update rust crate hashbrown to v0.17.2 by [renovate\[bot\]](https://github.com/renovate[bot]) ([`f5a5c61`](https://github.com/kristof-mattei/autoheal-rs/commit/f5a5c6118ca23d3e3a9a48ec765c3e1e85727558))
+- *(deps)* Update rust crate clap to v4.6.10 by [renovate\[bot\]](https://github.com/renovate[bot]) ([`3eb551d`](https://github.com/kristof-mattei/autoheal-rs/commit/3eb551d7f342e315814ed58da3fe132f8245ef6e))
+- Use never type by [Kristof Mattei](https://github.com/kristof-mattei) ([`a4e8508`](https://github.com/kristof-mattei/autoheal-rs/commit/a4e85080193c6dcc927f60016a446bd1d550954f))
+
+### ⚙️ Miscellaneous Tasks
+
+- Set up mold, the toolchain and sccache in parallel by [Kristof Mattei](https://github.com/kristof-mattei) ([`b4b0af5`](https://github.com/kristof-mattei/autoheal-rs/commit/b4b0af5442b379ebaddb9a5eca15076bf84d47a4))
+- Run the setup steps of `deb-build` and `publish-crate` in parallel by [Kristof Mattei](https://github.com/kristof-mattei) ([`10d5fb5`](https://github.com/kristof-mattei/autoheal-rs/commit/10d5fb5bbe56911aea704d8fec285f2ce5d49b74))
+- Lock actions by [Kristof Mattei](https://github.com/kristof-mattei) ([`c1b5320`](https://github.com/kristof-mattei/autoheal-rs/commit/c1b53203d6d5f90e004b49b5172f674409d0b7f0))
+- Reword the `artipacked` ignore and zizmor token comments by [Kristof Mattei](https://github.com/kristof-mattei) ([`23ec59d`](https://github.com/kristof-mattei/autoheal-rs/commit/23ec59d54df5c7b9ff49dd4f4233803427b94d71))
 ## [5.1.6](https://github.com/kristof-mattei/autoheal-rs/compare/v5.1.5..v5.1.6) - 2026-11-17
 
 ### 🐛 Bug Fixes
