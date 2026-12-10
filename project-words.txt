@@ -39,7 +39,6 @@ rawfile
 retag
 retagging
 retags
-rhysd
 rustflags
 samply
 sccache
@@ -66,3 +65,4 @@ unseparated
 usernamehw
 vadimcn
 zizmor
+zizmor's
