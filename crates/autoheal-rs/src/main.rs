@@ -38,7 +38,7 @@ use crate::utils::task::spawn_with_name;
 use crate::webhook::WebHookNotifier;
 
 #[global_allocator]
-static GLOBAL: mimalloc::MiMalloc = mimalloc::MiMalloc;
+static GLOBAL: mimalloc3::MiMalloc = mimalloc3::MiMalloc;
 
 // under `docker stop`'s 10 second default grace period
 const DRAIN_BUDGET: Duration = Duration::from_secs(8);
