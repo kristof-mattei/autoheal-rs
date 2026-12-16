@@ -1,4 +1,15 @@
 <!-- header goes here -->
+## [5.1.9](https://github.com/kristof-mattei/autoheal-rs/compare/v5.1.8..v5.1.9) - 2026-12-16
+
+### 🐛 Bug Fixes
+
+- *(deps)* Update rust crate tokio to v1.54.2 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#3473](https://github.com/kristof-mattei/autoheal-rs/pull/3473) ([`b6f771a`](https://github.com/kristof-mattei/autoheal-rs/commit/b6f771a85f248c77cc48a3ea8de6b7544e19412b))
+- *(deps)* Update tokio-tracing monorepo by [renovate\[bot\]](https://github.com/renovate[bot]) in [#3478](https://github.com/kristof-mattei/autoheal-rs/pull/3478) ([`d924e24`](https://github.com/kristof-mattei/autoheal-rs/commit/d924e247829809637b917bb5f61dd8a8252aabd5))
+- Await holding invalid tracing types by [Kristof Mattei](https://github.com/kristof-mattei) in [#3482](https://github.com/kristof-mattei/autoheal-rs/pull/3482) ([`9117bbc`](https://github.com/kristof-mattei/autoheal-rs/commit/9117bbc5dd38f6a5fedb71d8cef033dd3aad7cc3))
+
+### ⚙️ Miscellaneous Tasks
+
+- Replace "hold" with "contain" in the workflow comments by [Kristof Mattei](https://github.com/kristof-mattei) in [#3484](https://github.com/kristof-mattei/autoheal-rs/pull/3484) ([`d255ec6`](https://github.com/kristof-mattei/autoheal-rs/commit/d255ec67af6e62c325332945f8bf755da4f6a469))
 ## [5.1.8](https://github.com/kristof-mattei/autoheal-rs/compare/v5.1.7..v5.1.8) - 2026-12-10
 
 ### 🐛 Bug Fixes
