@@ -1,4 +1,28 @@
 <!-- header goes here -->
+## [5.1.10](https://github.com/kristof-mattei/autoheal-rs/compare/v5.1.9..v5.1.10) - 2027-01-01
+
+### 🐛 Bug Fixes
+
+- *(ci)* Retry the inspection of new remote tags by [Kristof Mattei](https://github.com/kristof-mattei) in [#3546](https://github.com/kristof-mattei/autoheal-rs/pull/3546) ([`712f4d3`](https://github.com/kristof-mattei/autoheal-rs/commit/712f4d3e46698527fcced092501af640b82979a1))
+- *(deps)* Update rust crate libc to v0.2.192 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#3507](https://github.com/kristof-mattei/autoheal-rs/pull/3507) ([`72e97f0`](https://github.com/kristof-mattei/autoheal-rs/commit/72e97f02425ad6cdb742d4b0f1798d219856108d))
+- *(deps)* Update rust crate tokio to v1.55.1 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#3531](https://github.com/kristof-mattei/autoheal-rs/pull/3531) ([`09658fb`](https://github.com/kristof-mattei/autoheal-rs/commit/09658fb9956058d8522e879e58d9165b118169ca))
+- *(deps)* Update rust crate reqwest to v0.13.6 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#3539](https://github.com/kristof-mattei/autoheal-rs/pull/3539) ([`a102183`](https://github.com/kristof-mattei/autoheal-rs/commit/a10218324d5d7bad1efee23eba8e018b16e34236))
+
+### 🚜 Refactor
+
+- *(ci)* Replace the manual retry loops with `retry` by [Kristof Mattei](https://github.com/kristof-mattei) in [#3546](https://github.com/kristof-mattei/autoheal-rs/pull/3546) ([`a6bf9db`](https://github.com/kristof-mattei/autoheal-rs/commit/a6bf9db9b647f33fcac344d8e2b3302dc91ac8ad))
+- Replace the Windows `receive` function with a `#[cfg]` branch in `select!` by [Kristof Mattei](https://github.com/kristof-mattei) in [#3541](https://github.com/kristof-mattei/autoheal-rs/pull/3541) ([`8fd9049`](https://github.com/kristof-mattei/autoheal-rs/commit/8fd90490d67f4e39c5bccc335b83c740598d5457))
+
+### ⚙️ Miscellaneous Tasks
+
+- Let Renovate update the rustfmt nightly by [Kristof Mattei](https://github.com/kristof-mattei) in [#3499](https://github.com/kristof-mattei/autoheal-rs/pull/3499) ([`e9ec860`](https://github.com/kristof-mattei/autoheal-rs/commit/e9ec860c9b94accafd7f38da33dc0eda74d5eaf0))
+- Document the `matchStrings` constraint on `TOOLCHAIN` by [Kristof Mattei](https://github.com/kristof-mattei) in [#3500](https://github.com/kristof-mattei/autoheal-rs/pull/3500) ([`48a6a65`](https://github.com/kristof-mattei/autoheal-rs/commit/48a6a655a936173069595cde54723c3d2538cbbf))
+- Check the dependency licenses with `cargo-deny` by [Kristof Mattei](https://github.com/kristof-mattei) in [#3501](https://github.com/kristof-mattei/autoheal-rs/pull/3501) ([`c64e821`](https://github.com/kristof-mattei/autoheal-rs/commit/c64e821ebfb2c4df617a67070bb6ac6ba0425179))
+- Remove the `cargo-deny` license check by [Kristof Mattei](https://github.com/kristof-mattei) in [#3503](https://github.com/kristof-mattei/autoheal-rs/pull/3503) ([`1d1c4b7`](https://github.com/kristof-mattei/autoheal-rs/commit/1d1c4b74756612ed2ec4499837839cecc86d9306))
+- Format double quotes in toml by [Kristof Mattei](https://github.com/kristof-mattei) in [#3535](https://github.com/kristof-mattei/autoheal-rs/pull/3535) ([`45aed71`](https://github.com/kristof-mattei/autoheal-rs/commit/45aed71cf9f7ebb61f16c7a209024d62775647da))
+- Set `trim-paths` for release builds by [Kristof Mattei](https://github.com/kristof-mattei) in [#3537](https://github.com/kristof-mattei/autoheal-rs/pull/3537) ([`54c623d`](https://github.com/kristof-mattei/autoheal-rs/commit/54c623d0c67d2e84c419c8bf35ca89985b93e640))
+- Move `trim-paths` to `.cargo/config.toml` by [Kristof Mattei](https://github.com/kristof-mattei) in [#3537](https://github.com/kristof-mattei/autoheal-rs/pull/3537) ([`1a5c28d`](https://github.com/kristof-mattei/autoheal-rs/commit/1a5c28d01b7fec2ab12ba3b8a9ceb85e53be3a9a))
+- Format double quotes in toml by [Kristof Mattei](https://github.com/kristof-mattei) in [#3537](https://github.com/kristof-mattei/autoheal-rs/pull/3537) ([`355af0f`](https://github.com/kristof-mattei/autoheal-rs/commit/355af0f7e095a8c668d1038f5174fa0a2228896f))
 ## [5.1.9](https://github.com/kristof-mattei/autoheal-rs/compare/v5.1.8..v5.1.9) - 2026-12-16
 
 ### 🐛 Bug Fixes
